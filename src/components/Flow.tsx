@@ -422,6 +422,60 @@ function Body() {
         </div>
       </section>
 
+      <section className="border-t border-ion-500/12 bg-void-950/60 px-6 py-16 md:px-12">
+        <div className="mx-auto max-w-6xl rounded-xl border border-ion-500/25 bg-void-950 p-6 md:p-8">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="label-mono text-cyan-400">
+              <T v={{ en: "SOVEREIGN INFRASTRUCTURE · 0% PLATFORM FEE", zh: "主权基础设施 · 零中介抽成" }} />
+            </div>
+            <div className="font-mono text-[0.62rem] uppercase tracking-[0.2em] text-ghost-400">
+              5-Chain USDC/USDT · PayPal · WeChat/Alipay
+            </div>
+          </div>
+          <h3 className="display mt-3 text-2xl text-ghost-50 md:text-3xl">
+            <T v={{ en: "Own Your Focus, Code & Revenue Rails", zh: "掌控你的专注、代码与现金流管道" }} />
+          </h3>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ghost-300">
+            <T v={{
+              en: "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 79-tool Sovereign AI Hub ($59 vs $1,663 — save $1,604 across 77 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
+              zh: "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 79 工具 Sovereign AI 77件套源码 ($59 对比单买 $1,663 立省 $1,604) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。",
+            }} />
+          </p>
+          <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+            <a href="https://psyverse.fun/pay?src=flow-state" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-ion-500/25 bg-void-900/60 p-5 hover:border-cyan-400 transition">
+              <div className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-cyan-400">
+                <T v={{ en: "FLAGSHIP TREATISE · $29 / ¥99", zh: "旗舰著作 · ¥99 / $29" }} />
+              </div>
+              <div className="display mt-1 text-lg text-ghost-50">
+                <T v={{ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" }} />
+              </div>
+              <p className="mt-1 text-xs text-ghost-300">
+                <T v={{ en: "94-page vector PDF + offline Web-Book + Obsidian bi-directional vault.", zh: "94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库。" }} />
+              </p>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=flow-state" target="_blank" rel="noopener noreferrer" className="block rounded-lg border border-ion-500/25 bg-void-900/60 p-5 hover:border-cyan-400 transition">
+              <div className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-cyan-400">
+                <T v={{ en: "PRODUCTION BUNDLE · $59 VS $1,663", zh: "生产源码合辑 · $59 对比 $1,663" }} />
+              </div>
+              <div className="display mt-1 text-lg text-ghost-50">
+                <T v={{ en: "Sovereign AI Hub (79 Tools · 77 Kits) →", zh: "Sovereign AI Hub（79 工具 · 77 源码包）→" }} />
+              </div>
+              <p className="mt-1 text-xs text-ghost-300">
+                <T v={{ en: "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted kits.", zh: "79 款在线 Base USDC x402 API & MCP 端点 + 77 套自托管源码包。" }} />
+              </p>
+            </a>
+          </div>
+          <div className="mt-5 flex flex-wrap gap-6 font-mono text-xs text-ghost-400">
+            <a href="https://ai-for-money.psyverse.fun/?src=flow-state" target="_blank" rel="noopener noreferrer" className="hover:text-cyan-300">
+              <T v={{ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" }} />
+            </a>
+            <a href="https://psyverse.fun/payment?src=flow-state" target="_blank" rel="noopener noreferrer" className="hover:text-cyan-300">
+              <T v={{ en: "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗", zh: "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" }} />
+            </a>
+          </div>
+        </div>
+      </section>
+
       <footer className="border-t border-ion-500/12 bg-void-950 px-6 py-16 md:px-12">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 md:grid-cols-3">
           <div>
